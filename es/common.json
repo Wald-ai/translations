@@ -40,5 +40,22 @@
   "altMenu": "Menú",
   "altNewChat": "nuevo chat",
   "altClose": "cerrar",
-  "altNewVersion": "nueva versión"
+  "altNewVersion": "nueva versión",
+  "errorBoundaryTitle": "Algo salió mal",
+  "errorBoundaryDescription": "Esta página tuvo un problema. Normalmente se soluciona al intentarlo de nuevo.",
+  "errorBoundaryRetry": "Intentar de nuevo",
+  "errorBoundaryReload": "Recargar la página",
+  "errorBoundaryMessageFailed": "No se pudo mostrar este mensaje.",
+  "pwaOfflineBanner": "Estás sin conexión. Aún puedes ver chats guardados. Conéctate para enviar.",
+  "pwaBackOnline": "Conexión restablecida.",
+  "pwaOfflineTitle": "Sin conexión",
+  "pwaOfflineDescription": "Iniciar sesión requiere conexión a internet. Si ya iniciaste sesión, aún puedes leer chats sincronizados previamente.",
+  "pwaOfflineRetry": "Reintentar",
+  "pwaOfflineViewCachedChats": "Ver chats guardados",
+  "pwaUpdateAvailable": "Actualización disponible",
+  "pwaUpdateReload": "Recargar",
+  "pwaOfflineSendBlocked": "Conéctate a internet para enviar mensajes.",
+  "pwaOfflineNeedKeys": "Desbloquea tus claves cuando vuelvas a estar en línea para leer los chats guardados.",
+  "pwaOfflineMediaUnavailable": "Las imágenes y archivos no están disponibles sin conexión.",
+  "pwaOfflineNewChatDisabled": "Conéctate para iniciar un chat nuevo."
 }

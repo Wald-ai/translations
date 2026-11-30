@@ -40,5 +40,22 @@
   "altMenu": "Menu",
   "altNewChat": "new chat",
   "altClose": "close",
-  "altNewVersion": "new version"
+  "altNewVersion": "new version",
+  "errorBoundaryTitle": "Something went wrong",
+  "errorBoundaryDescription": "This page ran into a problem. Trying again usually fixes it.",
+  "errorBoundaryRetry": "Try again",
+  "errorBoundaryReload": "Reload page",
+  "errorBoundaryMessageFailed": "This message could not be displayed.",
+  "pwaOfflineBanner": "You're offline. You can still view cached chats. Connect to send.",
+  "pwaBackOnline": "Back online.",
+  "pwaOfflineTitle": "You're offline",
+  "pwaOfflineDescription": "Sign-in needs an internet connection. If you were already signed in, you can still read previously synced chats.",
+  "pwaOfflineRetry": "Retry",
+  "pwaOfflineViewCachedChats": "View cached chats",
+  "pwaUpdateAvailable": "Update available",
+  "pwaUpdateReload": "Reload",
+  "pwaOfflineSendBlocked": "Connect to the internet to send messages.",
+  "pwaOfflineNeedKeys": "Unlock your keys when you're back online to read cached chats.",
+  "pwaOfflineMediaUnavailable": "Images and files are not available offline.",
+  "pwaOfflineNewChatDisabled": "Connect to start a new chat."
 }
