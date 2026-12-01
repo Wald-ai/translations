@@ -6,10 +6,10 @@
   "uploadFromGoogleDrive": "Téléverser depuis Google Drive",
   "sharepoint": "SharePoint",
   "oneDrive": "Microsoft OneDrive",
-  "googleDrive": "Disque Google",
+  "googleDrive": "Google Drive",
   "googleDriveLoadError": "Impossible de charger Google Drive",
   "altDeviceUpload": "Téléversement depuis l'appareil",
   "altSharepoint": "SharePoint",
   "altOneDrive": "Microsoft OneDrive",
-  "altGoogleDrive": "Disque Google"
+  "altGoogleDrive": "Google Drive"
 }
