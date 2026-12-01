@@ -1,0 +1,14 @@
+{
+  "pageTitle": "Assistance | {brandName}",
+  "heading": "Assistance",
+  "faqButton": "Foire aux questions",
+  "formHeading": "Comment pouvons-nous vous aider ?",
+  "formDescription": "Envoyez-nous votre demande. Nous vous répondrons dès que possible.",
+  "formReachUs": "Vous pouvez aussi nous joindre à <link>{email}</link>",
+  "emailPlaceholder": "Votre adresse e-mail",
+  "messagePlaceholder": "Saisissez votre demande ici...",
+  "sendButton": "Envoyer",
+  "sendSuccess": "Demande envoyée. Nous vous répondrons bientôt.",
+  "sendError": "Échec de l’envoi. Veuillez réessayer plus tard.",
+  "queryLabel": "Votre demande"
+}

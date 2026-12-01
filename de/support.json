@@ -1,0 +1,14 @@
+{
+  "pageTitle": "Kundensupport | {brandName}",
+  "heading": "Kundensupport",
+  "faqButton": "Häufig gestellte Fragen",
+  "formHeading": "Wie können wir Ihnen helfen?",
+  "formDescription": "Senden Sie uns Ihre Anfrage. Wir melden uns so schnell wie möglich.",
+  "formReachUs": "Sie können uns auch unter <link>{email}</link> erreichen",
+  "emailPlaceholder": "Ihre E-Mail-Adresse",
+  "messagePlaceholder": "Geben Sie hier Ihre Anfrage ein...",
+  "sendButton": "Senden",
+  "sendSuccess": "Anfrage erfolgreich gesendet. Wir melden uns bald bei Ihnen.",
+  "sendError": "Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.",
+  "queryLabel": "Ihre Anfrage"
+}

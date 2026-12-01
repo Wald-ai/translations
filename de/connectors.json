@@ -1,0 +1,15 @@
+{
+  "uploadFromDevice": "Vom Gerät hochladen",
+  "uploadFromComputer": "Vom Computer hochladen",
+  "uploadFromSharepoint": "Von SharePoint hochladen",
+  "uploadFromOneDrive": "Von OneDrive hochladen",
+  "uploadFromGoogleDrive": "Von Google Drive hochladen",
+  "sharepoint": "Sharepoint",
+  "oneDrive": "OneDrive",
+  "googleDrive": "Google Drive",
+  "googleDriveLoadError": "Google Drive konnte nicht geladen werden",
+  "altDeviceUpload": "Geräte-Upload",
+  "altSharepoint": "Sharepoint",
+  "altOneDrive": "OneDrive",
+  "altGoogleDrive": "Google Drive"
+}

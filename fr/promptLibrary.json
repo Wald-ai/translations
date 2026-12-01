@@ -1,0 +1,23 @@
+{
+  "pageTitle": "Bibliothèque de prompts",
+  "structuredDataDescription": "Découvrez comment Wald.ai révolutionne la technologie IA pour offrir aux entreprises des solutions conversationnelles sécurisées, évolutives et personnalisables.",
+  "heading": "Bibliothèque intelligente de prompts Wald",
+  "subtitle": "Découvrez des prompts qui libèrent des façons plus puissantes d'utiliser Wald",
+  "searchPlaceholder": "Rechercher un prompt...",
+  "noPromptsFound": "Aucun prompt trouvé",
+  "backToAllPrompts": "Retour à tous les prompts",
+  "customizePrompt": "Personnalisez votre prompt",
+  "enterFieldPlaceholder": "Saisir {label}",
+  "promptPreview": "Aperçu du prompt",
+  "pastePromptOnWald": "Coller le prompt sur Wald",
+  "relatedPrompts": "Autres prompts connexes",
+  "deptAll": "Tous les départements",
+  "deptMarketing": "Communication marketing",
+  "deptSales": "Ventes",
+  "deptCustomerService": "Service client",
+  "deptProduct": "Produit",
+  "deptEngineering": "Ingénierie",
+  "deptHR": "RH",
+  "deptExecutive": "Direction",
+  "deptManager": "Management"
+}
