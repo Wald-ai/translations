@@ -40,5 +40,22 @@
   "altMenu": "Menu",
   "altNewChat": "nova conversa",
   "altClose": "fechar",
-  "altNewVersion": "nova versão"
+  "altNewVersion": "nova versão",
+  "errorBoundaryTitle": "Algo deu errado",
+  "errorBoundaryDescription": "Esta página encontrou um problema. Tentar de novo costuma resolver.",
+  "errorBoundaryRetry": "Tentar de novo",
+  "errorBoundaryReload": "Recarregar a página",
+  "errorBoundaryMessageFailed": "Não foi possível exibir esta mensagem.",
+  "pwaOfflineBanner": "Você está offline. Ainda pode ver chats em cache. Conecte-se para enviar.",
+  "pwaBackOnline": "De volta online.",
+  "pwaOfflineTitle": "Você está offline",
+  "pwaOfflineDescription": "Entrar requer conexão com a internet. Se você já estiver conectado, ainda pode ler chats sincronizados anteriormente.",
+  "pwaOfflineRetry": "Tentar novamente",
+  "pwaOfflineViewCachedChats": "Ver chats em cache",
+  "pwaUpdateAvailable": "Atualização disponível",
+  "pwaUpdateReload": "Recarregar",
+  "pwaOfflineSendBlocked": "Conecte-se à internet para enviar mensagens.",
+  "pwaOfflineNeedKeys": "Desbloqueie suas chaves quando estiver online para ler os chats em cache.",
+  "pwaOfflineMediaUnavailable": "Imagens e arquivos não estão disponíveis offline.",
+  "pwaOfflineNewChatDisabled": "Conecte-se para iniciar um novo chat."
 }

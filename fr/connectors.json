@@ -1,0 +1,15 @@
+{
+  "uploadFromDevice": "Téléverser depuis l'appareil",
+  "uploadFromComputer": "Téléverser depuis l'ordinateur",
+  "uploadFromSharepoint": "Téléverser depuis SharePoint",
+  "uploadFromOneDrive": "Téléverser depuis OneDrive",
+  "uploadFromGoogleDrive": "Téléverser depuis Google Drive",
+  "sharepoint": "SharePoint",
+  "oneDrive": "Microsoft OneDrive",
+  "googleDrive": "Google Drive",
+  "googleDriveLoadError": "Impossible de charger Google Drive",
+  "altDeviceUpload": "Téléversement depuis l'appareil",
+  "altSharepoint": "SharePoint",
+  "altOneDrive": "Microsoft OneDrive",
+  "altGoogleDrive": "Google Drive"
+}

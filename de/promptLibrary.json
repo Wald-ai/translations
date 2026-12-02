@@ -1,0 +1,23 @@
+{
+  "pageTitle": "Prompt-Bibliothek",
+  "structuredDataDescription": "Erfahren Sie, wie Wald.ai die KI-Technologie revolutioniert, um Unternehmen sichere, skalierbare und anpassbare Konversationslösungen zu bieten.",
+  "heading": "Walds intelligente Prompt-Bibliothek",
+  "subtitle": "Entdecken Sie Prompts, die leistungsfähigere Nutzung von Wald ermöglichen",
+  "searchPlaceholder": "Prompt suchen...",
+  "noPromptsFound": "Keine Prompts gefunden",
+  "backToAllPrompts": "Zurück zu allen Prompts",
+  "customizePrompt": "Prompt anpassen",
+  "enterFieldPlaceholder": "{label} eingeben",
+  "promptPreview": "Prompt-Vorschau",
+  "pastePromptOnWald": "Prompt in Wald einfügen",
+  "relatedPrompts": "Weitere verwandte Prompts",
+  "deptAll": "Alle Abteilungen",
+  "deptMarketing": "Marketing",
+  "deptSales": "Vertrieb",
+  "deptCustomerService": "Kundenservice",
+  "deptProduct": "Produkt",
+  "deptEngineering": "Entwicklung",
+  "deptHR": "Personal",
+  "deptExecutive": "Geschäftsleitung",
+  "deptManager": "Management"
+}
